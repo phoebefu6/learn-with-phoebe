@@ -2507,11 +2507,10 @@
       "icon": "🥇",
       "bucket": "deng",
       "diff": 2,
-      "audience": "both",
+      "audience": "builder",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Build the Raw, Bronze, Silver and Gold layers for real on S3: Glue jobs that extract and transform, schedules that trigger them, and checks that prove each layer earned its name."
+      "sessions": 6,
+      "blurb": "Raw, Bronze, Silver and Gold on S3 with Glue jobs, triggers and the checks that gate each layer - a bench runs real Olist rows through every gate for constructed Ironbark Freight."
     },
     {
       "slug": "learn-lake-formation-athena-with-phoebe",
@@ -2555,11 +2554,10 @@
       "icon": "🧱",
       "bucket": "deng",
       "diff": 2,
-      "audience": "both",
+      "audience": "builder",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "The shared layer every data platform stands on: a VPC with private subnets and endpoints, IAM roles and OIDC, ECR for images, CloudWatch logs and alarms."
+      "sessions": 6,
+      "blurb": "The layer every data platform stands on: private subnets, endpoints, IAM roles with OIDC, ECR and CloudWatch - a bench walks each request hop by hop and prices NAT against endpoints for constructed Ironbark Freight."
     },
     {
       "slug": "learn-ship-data-app-aws-with-phoebe",
