@@ -2518,11 +2518,10 @@
       "icon": "🛡️",
       "bucket": "dsec",
       "diff": 2,
-      "audience": "both",
+      "audience": "builder",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "The AWS-native way to say who sees what: Lake Formation tags and access tiers for PII, Athena workgroups with byte limits, and read-only SQL roles that apps cannot escape."
+      "sessions": 6,
+      "blurb": "Who sees which part of the lake: Lake Formation grants and LF-Tags, PII by column, row and cell, Athena byte limits and app roles that cannot escape - a bench runs real Olist rows through every persona's grants for constructed Ironbark Freight."
     },
     {
       "slug": "learn-cross-account-data-sharing-with-phoebe",
@@ -2530,11 +2529,10 @@
       "icon": "🔁",
       "bucket": "deng",
       "diff": 3,
-      "audience": "both",
+      "audience": "builder",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Move data from a Redshift source account into a lake account without it ever leaving the client's AWS estate: data shares, cross-account roles, and the audit trail that proves it."
+      "sessions": 6,
+      "blurb": "Share data between a Redshift source account and a lake account without leaving the estate: both-sides policies, datashares, cross-account S3 and KMS, and the audit trail - a bench walks each request and names the side that decided for constructed Ironbark Freight."
     },
     {
       "slug": "learn-gitlab-scalr-aws-with-phoebe",
