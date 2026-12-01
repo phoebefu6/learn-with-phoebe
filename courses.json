@@ -2542,8 +2542,7 @@
       "diff": 3,
       "audience": "both",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
+      "sessions": 6,
       "blurb": "Wire the deploy path end to end: GitLab CI hands Terraform to Scalr remote runs, OIDC replaces stored keys, and policy checks stop a bad plan before it touches AWS."
     },
     {
@@ -2565,8 +2564,7 @@
       "diff": 3,
       "audience": "both",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
+      "sessions": 6,
       "blurb": "Serve a data app from browser to database: CloudFront with an allow-list, an ALB, a React service on Fargate, app services behind it and RDS Postgres for platform data."
     },
     {
