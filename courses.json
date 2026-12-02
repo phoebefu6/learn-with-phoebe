@@ -2049,16 +2049,15 @@
       "blurb": "Short movement breaks at a desk, following Priyanka, a constructed analyst who sits nine hours a day - what long sitting does and does not do, why there is no perfect posture, a three-minute routine drawn step by step, eyes and wrists. A break bench turns your workday into sitting bouts and shows which breaks meetings swallow. Not medical advice."
     },
     {
-      "slug": "learn-walking-posture-with-phoebe",
-      "title": "Walking & Posture for Desk Workers",
+      "slug": "learn-walking-with-phoebe",
+      "title": "Walking",
       "icon": "🚶",
       "bucket": "move",
       "diff": 1,
       "audience": "both",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Sitting, standing and walking through a desk day, taught as movement habits; not medical advice."
+      "sessions": 6,
+      "blurb": "How much walking the studies actually support, at what pace, and how to fit it into a desk day: walking meetings, the commute and a habit a team keeps. Habits, not medical advice."
     },
     {
       "slug": "learn-sleep-basics-with-phoebe",
