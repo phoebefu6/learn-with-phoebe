@@ -1735,9 +1735,8 @@
       "diff": 1,
       "audience": "both",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "A week you can see: triage rules, calendar blocks and the small automations that hold them."
+      "sessions": 6,
+      "blurb": "A week you can see: the settings that hold it. Labels, filters and rules that sort mail before you read it, and calendar defaults that leave room to work."
     },
     {
       "slug": "learn-skills-library-with-phoebe",
