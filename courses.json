@@ -1376,6 +1376,30 @@
       "blurb": "Deciding what the data is for before any method: diagnosis, ambition, the first three bets on a computed bench, operating model and funding, for a constructed insurer."
     },
     {
+      "slug": "learn-hiring-data-team-with-phoebe",
+      "title": "Hiring & Building a Data Team",
+      "icon": "🧑‍🤝‍🧑",
+      "bucket": "lead",
+      "diff": 3,
+      "audience": "leader",
+      "format": "interactive",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Which role to hire first, the team shape, and an interview loop that predicts the job; scored on a loop lab built on published validity research."
+    },
+    {
+      "slug": "learn-change-management-with-phoebe",
+      "title": "Change Management for Data & AI",
+      "icon": "🔄",
+      "bucket": "lead",
+      "diff": 2,
+      "audience": "both",
+      "format": "interactive",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Shipped is not adopted: ADKAR, Kotter and the diffusion maths behind real use, on an adoption-curve lab with champions, training and friction as levers."
+    },
+    {
       "slug": "learn-economics-with-phoebe",
       "title": "Economics for Data and AI Teams",
       "icon": "🏷️",
