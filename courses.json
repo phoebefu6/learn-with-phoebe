@@ -2687,10 +2687,9 @@
       "bucket": "deng",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Snowflake as a data and AI team meets it - warehouses and credits, roles and grants, data sharing, and AI functions on governed data."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "Snowflake as a data and AI team meets it - warehouses and the credit bill, roles and grants, Time Travel and masking, sharing without copying, Cortex AI on governed data - a no-account leader track plus a builder track on the 30-day trial. The live bench prices a whole day of warehouses by the second and resolves 38 role-and-grant cases, for constructed Quillbank Outfitters."
     },
     {
       "slug": "learn-ship-first-data-product-with-phoebe",
