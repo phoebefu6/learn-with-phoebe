@@ -2608,6 +2608,126 @@
       "format": "interactive",
       "sessions": 3,
       "blurb": "AWS's agentic workspace in three sessions: what Quick is and how its parts fit, the four-line bill and where your prompts are really processed, and a bench that computes Quick against an in-house knowledge platform for constructed Oakmere Insurance, crossing at 1,147 people, then checks eleven must-haves Region by Region."
+    },
+    {
+      "slug": "learn-azure-with-phoebe",
+      "title": "Azure for Data & AI Teams",
+      "icon": "☁️",
+      "bucket": "deng",
+      "diff": 2,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Azure as a data and AI team meets it - tenants, subscriptions and resource groups, Entra ID and RBAC, Fabric and Synapse, and the bill behind every choice."
+    },
+    {
+      "slug": "learn-finops-with-phoebe",
+      "title": "FinOps for Data & AI Leaders",
+      "icon": "💰",
+      "bucket": "lead",
+      "diff": 3,
+      "audience": "leader",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Own the cloud and LLM bill like a budget holder - unit economics per query and per call, showback, commitments, and the cost levers a leader can pull."
+    },
+    {
+      "slug": "learn-graph-analytics-with-phoebe",
+      "title": "Graph & Network Analytics",
+      "icon": "🕸️",
+      "bucket": "ds",
+      "diff": 3,
+      "audience": "builder",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Analyse the graph, not just build it - centrality, communities, paths and fraud rings, computed for real in the browser."
+    },
+    {
+      "slug": "learn-context-engineering-with-phoebe",
+      "title": "Context Engineering",
+      "icon": "🧠",
+      "bucket": "ai",
+      "diff": 3,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "The step between prompts and agents - what goes into the window, memory, token budgets, retrieval limits and trimming tool output."
+    },
+    {
+      "slug": "learn-ai-healthcare-with-phoebe",
+      "title": "AI in Healthcare",
+      "icon": "🩺",
+      "bucket": "aiap",
+      "diff": 2,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "AI applied to care delivery and health operations on a constructed clinic case - triage, documentation, scheduling, and the safety and privacy lines."
+    },
+    {
+      "slug": "learn-interactive-dataviz-with-phoebe",
+      "title": "Interactive Data Viz",
+      "icon": "📈",
+      "bucket": "viz",
+      "diff": 3,
+      "audience": "builder",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Build interactive charts in code with D3 and Observable Plot - scales, transitions, linked views and accessible interaction."
+    },
+    {
+      "slug": "learn-snowflake-with-phoebe",
+      "title": "Snowflake for Data & AI Teams",
+      "icon": "❄️",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Snowflake as a data and AI team meets it - warehouses and credits, roles and grants, data sharing, and AI functions on governed data."
+    },
+    {
+      "slug": "learn-ship-first-data-product-with-phoebe",
+      "title": "Ship Your First Data Product",
+      "icon": "🚀",
+      "bucket": "ship",
+      "diff": 2,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "The on-ramp to shipping end to end - one small data product from question to live users, before the bigger playbooks."
+    },
+    {
+      "slug": "learn-data-collection-with-phoebe",
+      "title": "Data Collection: APIs & Scraping",
+      "icon": "🧲",
+      "bucket": "prog",
+      "diff": 2,
+      "audience": "builder",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Get the data the analysis assumes - public APIs, pagination and rate limits, scraping with care, and the terms-of-service line."
+    },
+    {
+      "slug": "learn-financial-modelling-with-phoebe",
+      "title": "Financial Modelling",
+      "icon": "🧮",
+      "bucket": "biz",
+      "diff": 3,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Build a driver-based model in a spreadsheet - revenue drivers, scenarios, unit economics and a model a reader can audit."
     }
   ]
 }
