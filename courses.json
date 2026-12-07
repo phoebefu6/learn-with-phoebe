@@ -2616,10 +2616,9 @@
       "bucket": "deng",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Azure as a data and AI team meets it - tenants, subscriptions and resource groups, Entra ID and RBAC, Fabric and Synapse, and the bill behind every choice."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "Azure as a data and AI team meets it - the tenant-to-resource tree, Entra ID and RBAC with deny assignments, ADLS Gen2, Azure SQL and Cosmos DB, Microsoft Fabric and its capacity meter, Foundry for AI teams - a no-account leader track plus a builder track on a free account, the Fabric trial and your laptop. The live bench resolves 33 RBAC cases and simulates Fabric smoothing and throttling through a month-end close, for constructed Brackenmoor Clinics."
     },
     {
       "slug": "learn-finops-with-phoebe",
