@@ -2726,6 +2726,42 @@
       "sessions": 0,
       "status": "planned",
       "blurb": "Build a driver-based model in a spreadsheet - revenue drivers, scenarios, unit economics and a model a reader can audit."
+    },
+    {
+      "slug": "learn-appsflyer-with-phoebe",
+      "title": "AppsFlyer for Marketing Attribution",
+      "icon": "📲",
+      "bucket": "data",
+      "diff": 2,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Mobile attribution as AppsFlyer runs it - installs and attribution windows, deep links, SKAN and privacy limits, fraud signals, and raw-data export to the warehouse."
+    },
+    {
+      "slug": "learn-firebase-with-phoebe",
+      "title": "Firebase for Data & AI Teams",
+      "icon": "🔥",
+      "bucket": "deng",
+      "diff": 2,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "Firebase as a data team meets it - Analytics events and user properties, Remote Config and A/B tests, Crashlytics, and the BigQuery export that turns app events into tables."
+    },
+    {
+      "slug": "learn-bigquery-with-phoebe",
+      "title": "BigQuery for Data & AI Teams",
+      "icon": "🔎",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "both",
+      "format": "concept",
+      "sessions": 0,
+      "status": "planned",
+      "blurb": "BigQuery in depth - slots and the on-demand bill, partitioning and clustering, nested and repeated fields, materialized views, access controls, and BigQuery ML."
     }
   ]
 }
