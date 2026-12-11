@@ -2734,10 +2734,9 @@
       "bucket": "data",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Mobile attribution as AppsFlyer runs it - installs and attribution windows, deep links, SKAN and privacy limits, fraud signals, and raw-data export to the warehouse."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "AppsFlyer as a mobile marketing team meets it - implementation, data collection, data validation, metric building and analytics - a no-account leader track plus a builder track. The live bench validates constructed Kettle & Co Tea Club app rows against planted defects, then rebuilds eCPI, ROAS, retention and LTV by media source as each fix lands."
     },
     {
       "slug": "learn-firebase-with-phoebe",
