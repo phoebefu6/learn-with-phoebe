@@ -2756,10 +2756,9 @@
       "bucket": "deng",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "BigQuery in depth - slots and the on-demand bill, partitioning and clustering, nested and repeated fields, materialized views, access controls, and BigQuery ML."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "BigQuery in depth - what you pay for, partitioning and clustering, nested data, views, access controls and BigQuery ML - with a bench that prices Kettle & Co's constructed Tea Club queries rung by rung."
     }
   ]
 }
