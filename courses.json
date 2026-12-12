@@ -2745,10 +2745,9 @@
       "bucket": "deng",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Firebase as a data team meets it - Analytics events and user properties, Remote Config and A/B tests, Crashlytics, and the BigQuery export that turns app events into tables."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "Firebase as the data team meets it - Analytics, Crashlytics, Remote Config and A/B Testing, Firestore, AI Logic and the BigQuery export - with a bench that validates Kettle & Co's constructed Tea Club export row by row."
     },
     {
       "slug": "learn-bigquery-with-phoebe",
