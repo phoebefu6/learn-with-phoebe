@@ -1750,6 +1750,17 @@
       "blurb": "Personal ops with AI - where your week goes, triage rules against an AI judge, follow-ups that do not fall through, agents scoped to read, draft or send, and a weekly review. The live bench scores your triage rules on 390 real Enron emails labelled by what their owners actually did."
     },
     {
+      "slug": "learn-raspberry-pi-5-with-phoebe",
+      "title": "Raspberry Pi 5: Own Your Memory",
+      "icon": "🍓",
+      "bucket": "prod",
+      "diff": 3,
+      "audience": "both",
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "A tool-agnostic second brain: plain markdown on a Pi 5 you own, every AI and note app a replaceable pipe, from PRD to build, with a bench that measures your lock-in."
+    },
+    {
       "slug": "learn-inbox-calendar-systems-with-phoebe",
       "title": "Inbox & Calendar Systems",
       "icon": "📅",
