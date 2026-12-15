@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14",
-  "courses_live": 230,
-  "courses_planned": 10,
+  "updated": "2026-12-15",
+  "courses_live": 231,
+  "courses_planned": 9,
   "courses_total": 240,
-  "sessions_live": 2409,
+  "sessions_live": 2415,
   "buckets_live": 18,
-  "repos_live": 245,
+  "repos_live": 247,
   "live_course_slugs": [
     "learn-agent-launch-with-phoebe",
     "learn-agent-secrets-access-with-phoebe",
@@ -236,7 +236,8 @@
     "learn-workbuddy-with-phoebe",
     "learn-yoga-course-design-with-phoebe",
     "learn-yoga-flow-design-with-phoebe",
-    "learn-yoga-theory-with-phoebe"
+    "learn-yoga-theory-with-phoebe",
+    "learn-yoga-with-phoebe"
   ],
   "first_seen": {
     "learn-agent-launch-with-phoebe": "2026-08-20",
@@ -468,7 +469,10 @@
     "learn-workbuddy-with-phoebe": "2026-08-20",
     "learn-yoga-course-design-with-phoebe": "2026-10-12",
     "learn-yoga-flow-design-with-phoebe": "2026-11-25",
-    "learn-yoga-theory-with-phoebe": "2026-08-20"
+    "learn-yoga-theory-with-phoebe": "2026-08-20",
+    "learn-yoga-with-phoebe": "2026-12-15"
   },
-  "unlisted_course_repos": []
+  "unlisted_course_repos": [
+    "learn-self-hosting-with-phoebe"
+  ]
 }
