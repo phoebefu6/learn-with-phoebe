@@ -2003,6 +2003,17 @@
       "blurb": "Start yoga at home from zero, following Wren, a constructed desk worker - a space and props you already own, breath as your pace, effort not pain, a Practice Planner that checks your week against WHO and NHS guidance in the browser, joining a class well, and a habit that survives a bad week. Not medical advice."
     },
     {
+      "slug": "learn-strength-at-home-with-phoebe",
+      "title": "Strength at Home",
+      "icon": "🎒",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Get stronger at home from zero with a chair, a stair and a backpack, following Juno, a constructed parent with 25 minutes in the evening - six moves with easier and harder steps, how hard is hard enough, and a Strength Week Planner that colours in a body map to show which muscle groups your week misses. Not medical advice."
+    },
+    {
       "slug": "learn-yoga-theory-with-phoebe",
       "title": "Yoga Theory",
       "icon": "📿",
