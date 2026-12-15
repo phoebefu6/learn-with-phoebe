@@ -1993,15 +1993,14 @@
     },
     {
       "slug": "learn-yoga-with-phoebe",
-      "title": "Yoga: Foundations & Flow",
-      "icon": "🤸",
+      "title": "Yoga at Home",
+      "icon": "🏠",
       "bucket": "move",
-      "diff": 2,
+      "diff": 1,
       "audience": "everyone",
-      "format": "video",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Alignment principles, breath-linked movement, and sequencing theory - form demos stay real, not AI-generated."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Start yoga at home from zero, following Wren, a constructed desk worker - a space and props you already own, breath as your pace, effort not pain, a Practice Planner that checks your week against WHO and NHS guidance in the browser, joining a class well, and a habit that survives a bad week. Not medical advice."
     },
     {
       "slug": "learn-yoga-theory-with-phoebe",
