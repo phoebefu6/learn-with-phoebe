@@ -2763,10 +2763,9 @@
       "bucket": "prog",
       "diff": 2,
       "audience": "builder",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Get the data the analysis assumes - public APIs, pagination and rate limits, scraping with care, and the terms-of-service line."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Collect one dataset you can trust, refresh and defend: ask first, call an API, get every page of a list that moves, wait when told, scrape with care, and prove the result. You practise on a source that runs on your own computer."
     },
     {
       "slug": "learn-financial-modelling-with-phoebe",
