@@ -2736,10 +2736,9 @@
       "bucket": "lead",
       "diff": 3,
       "audience": "leader",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Own the cloud and LLM bill like a budget holder - unit economics per query and per call, showback, commitments, and the cost levers a leader can pull."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "The cloud and AI bill doubled, and nobody can say why? Read it, give every cost an owner, find the price of one answer, cut waste without breaking a promise, test a discount and present a budget. With a workbook, for leaders. No code."
     },
     {
       "slug": "learn-graph-analytics-with-phoebe",
