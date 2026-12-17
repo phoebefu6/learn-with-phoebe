@@ -2760,10 +2760,9 @@
       "bucket": "ai",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "The step between prompts and agents - what goes into the window, memory, token budgets, retrieval limits and trimming tool output."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Your assistant forgets, uses old facts or costs too much? Decide what it sees at each step: a budget for every part, a search with a limit, shorter tool replies and a memory policy. Then prove it helped, on one storm day of 40 messages."
     },
     {
       "slug": "learn-ai-healthcare-with-phoebe",
