@@ -2724,6 +2724,17 @@
       "blurb": "Snowflake as a data and AI team meets it - warehouses and the credit bill, roles and grants, Time Travel and masking, sharing without copying, Cortex AI on governed data - a no-account leader track plus a builder track on the 30-day trial. The live bench prices a whole day of warehouses by the second and resolves 38 role-and-grant cases, for constructed Quillbank Outfitters."
     },
     {
+      "slug": "learn-data-product-owner-with-phoebe",
+      "title": "Ship It: Data Product Owner",
+      "icon": "🧩",
+      "bucket": "ship",
+      "diff": 2,
+      "audience": "both",
+      "format": "interactive",
+      "sessions": 20,
+      "blurb": "From analyst to module owner to product owner: ideas, evidence, stories, reusable design, roadmap, launch and life cycle for a twelve-module data platform, with a live exercise on serving many clients from one module."
+    },
+    {
       "slug": "learn-ship-first-data-product-with-phoebe",
       "title": "Ship Your First Data Product",
       "icon": "🚀",
