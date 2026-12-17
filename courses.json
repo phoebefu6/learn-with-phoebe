@@ -2014,6 +2014,17 @@
       "blurb": "Get stronger at home from zero with a chair, a stair and a backpack, following Juno, a constructed parent with 25 minutes in the evening - six moves with easier and harder steps, how hard is hard enough, and a Strength Week Planner that colours in a body map to show which muscle groups your week misses. Not medical advice."
     },
     {
+      "slug": "learn-hiphop-dance-with-phoebe",
+      "title": "Hip-hop Dance",
+      "icon": "🕺",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand hip-hop dance before you ever dance it, following Rae, a constructed office worker with a ticket to a jam - the 1973 Bronx party and the arguments about it, the beat, bounce and rock, the classic steps drawn and credited, how a cypher works, and a Groove Lab where you speed up the beat until a dancer's bounce turns itself over. Theory, not a dance class."
+    },
+    {
       "slug": "learn-yoga-theory-with-phoebe",
       "title": "Yoga Theory",
       "icon": "📿",
