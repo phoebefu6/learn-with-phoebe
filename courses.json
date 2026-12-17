@@ -2739,12 +2739,11 @@
       "title": "Ship Your First Data Product",
       "icon": "🚀",
       "bucket": "ship",
-      "diff": 2,
+      "diff": 1,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "The on-ramp to shipping end to end - one small data product from question to live users, before the bigger playbooks."
+      "format": "interactive",
+      "sessions": 8,
+      "blurb": "From one question to three real users in eight sessions: cut it to two weeks, get trusted data, make it run alone, test your checks on thirty real mornings, launch small and review honestly."
     },
     {
       "slug": "learn-data-collection-with-phoebe",
