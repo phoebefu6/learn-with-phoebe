@@ -2025,6 +2025,72 @@
       "blurb": "Understand hip-hop dance before you ever dance it, following Rae, a constructed office worker with a ticket to a jam - the 1973 Bronx party and the arguments about it, the beat, bounce and rock, the classic steps drawn and credited, how a cypher works, and a Groove Lab where you speed up the beat until a dancer's bounce turns itself over. Theory, not a dance class."
     },
     {
+      "slug": "learn-jazz-dance-with-phoebe",
+      "title": "Jazz Dance",
+      "icon": "🎩",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand jazz dance before you ever dance it, following Otis, a constructed retired bus driver with a grandchild in a show - the cakewalk, the Savoy and the studio, the argument about credit, swing, isolations, fifteen steps and shapes drawn, and an Accent Lab where you move a shoulder by half a beat and watch the surprise score change. Theory, not a dance class."
+    },
+    {
+      "slug": "learn-kpop-dance-with-phoebe",
+      "title": "K-pop Dance",
+      "icon": "🫰",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand K-pop dance before you ever dance it, following Juni, a constructed school librarian running a cover club - agencies and choreographers, the point move, why matching arms look sharp, nine famous moves drawn and credited, and a Formation Lab where seven people change shape and you see who runs, who nearly crashes and who is hidden. Theory, not a dance class."
+    },
+    {
+      "slug": "learn-tiktok-dance-with-phoebe",
+      "title": "TikTok Dance",
+      "icon": "📱",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand short phone dances before you ever make one, following Remy, a constructed hospital porter planning a leaving party - the Twist to Renegade, who made what and who got the credit, eights in fifteen seconds, ten moves drawn, and a Frame Lab where you move the phone until everybody fits and the loop has no jump. Theory, not a dance class, and no posting needed."
+    },
+    {
+      "slug": "learn-waacking-with-phoebe",
+      "title": "Waacking",
+      "icon": "🪩",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand waacking before you ever dance it, following Lior, a constructed baker at a friend's first battle - punking in the gay clubs of 1970s Los Angeles, the people nearly forgotten, disco layers, eleven shapes drawn, when to cheer, and an Arm Lab that shows why folding the elbow lets a hand keep up with the music. Theory, not a dance class."
+    },
+    {
+      "slug": "learn-afro-dance-with-phoebe",
+      "title": "Afro Dance",
+      "icon": "🪘",
+      "bucket": "move",
+      "diff": 1,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Understand Afro dance by naming the place first, following Nell, a constructed caterer invited to a Nigerian-Ghanaian wedding - Afrobeat and Afrobeats, azonto, zanku, gwara gwara, kuduro and more with their cities and disputes, the seven-stroke bell, guest manners, and a Two-Rhythm Lab that puts one rhythm in the feet and another in the shoulders. Theory, not a dance class."
+    },
+    {
+      "slug": "learn-choreography-with-phoebe",
+      "title": "Choreography",
+      "icon": "📝",
+      "bucket": "move",
+      "diff": 2,
+      "audience": "everyone",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Make a one-minute group dance when you have never made one, following Bea, a constructed choir singer with six friends and a street party - a song as a map, four dials for changing a move, eleven devices, cleaning, feedback and credit, and a Phrase Lab where you arrange eight cards for six dancers and see what a canon costs."
+    },
+    {
       "slug": "learn-yoga-theory-with-phoebe",
       "title": "Yoga Theory",
       "icon": "📿",
