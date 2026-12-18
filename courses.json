@@ -2703,9 +2703,8 @@
       "diff": 3,
       "audience": "both",
       "format": "interactive",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Let people and AI agents use the platform safely: an MCP server over the Glue catalog, read-only Athena SQL as the only door, and the capstone that ties the whole AWS platform together."
+      "sessions": 6,
+      "blurb": "An AI agent that answers staff questions from your data lake can also leak, write or be confidently wrong. Write the catalog for it, give it named tools, lock it read-only in the lake, cap every query and test it with known answers. Starter MCP server, no AWS account needed."
     },
     {
       "slug": "learn-amazon-quick-with-phoebe",
