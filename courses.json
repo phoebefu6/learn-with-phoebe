@@ -2782,7 +2782,7 @@
       "audience": "builder",
       "format": "interactive",
       "sessions": 6,
-      "blurb": "Most readers never touch an interactive chart, so interaction has to earn its place. Build charts that respond, in D3: scales, keyed joins and transitions, brushing and linked views, keyboard and screen-reader access, and when Observable Plot is enough. Four live D3 exercises on a constructed bike-share year."
+      "blurb": "Many readers never touch an interactive chart, so interaction has to earn its place. Build charts that respond, in D3: scales, keyed joins and transitions, brushing and linked views, keyboard and screen-reader access, and when Observable Plot is enough. Four live D3 exercises on a constructed bike-share year."
     },
     {
       "slug": "learn-snowflake-with-phoebe",
