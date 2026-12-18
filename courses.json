@@ -2746,7 +2746,7 @@
       "bucket": "ds",
       "diff": 3,
       "audience": "builder",
-      "format": "concept",
+      "format": "interactive",
       "sessions": 6,
       "blurb": "Some answers are not in any row. Build a graph from tables, rank what matters, find six fraud rings among 400 accounts with community methods, predict the next link without leaking the answer, and write the case file. 105 designs computed in your browser, plus a NetworkX starter."
     },
