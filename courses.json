@@ -2768,10 +2768,9 @@
       "bucket": "aiap",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "AI applied to care delivery and health operations on a constructed clinic case - triage, documentation, scheduling, and the safety and privacy lines."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Judge an AI tool before it touches patients, on a constructed clinic: why an accurate alert can be wrong most times it fires, what happens when a model moves to a new site, auditing a note an AI scribe drafted, who waits when a no-show model books extra patients, and a one-page go-live review. Live exercises in five sessions. Not medical advice."
     },
     {
       "slug": "learn-interactive-dataviz-with-phoebe",
