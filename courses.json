@@ -2835,10 +2835,9 @@
       "bucket": "biz",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Build a driver-based model in a spreadsheet - revenue drivers, scenarios, unit economics and a model a reader can audit."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Most models that go wrong were started without a question and never checked. Build a driver-based model on a constructed plant-subscription business: the driver tree, a layout a stranger can follow, revenue from cohorts, unit economics and the LTV argument, scenario switches, and a review of a workbook with six planted mistakes. Live model in every session, real starter workbooks."
     },
     {
       "slug": "learn-appsflyer-with-phoebe",
