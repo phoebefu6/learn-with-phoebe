@@ -3001,7 +3001,7 @@
       "format": "concept",
       "sessions": 0,
       "status": "planned",
-      "blurb": "Why a model said what it said - SHAP, partial dependence, counterfactuals and an intro to looking inside LLMs - and when an explanation misleads; Model Risk keeps validation."
+      "blurb": "Why a loan model said what it said: shuffle importance, exact Shapley values from all 64 combinations, partial dependence, counterfactuals and explaining LLMs, plus where each explanation misleads. Live on a constructed lender."
     },
     {
       "slug": "learn-uplift-modelling-with-phoebe",
