@@ -2878,10 +2878,9 @@
       "bucket": "emrg",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "AI systems that learn how a world moves and plan inside it - JEPA, Genie, Cosmos and video prediction - and what they change for data teams; seams with Physical AI and Digital Twins."
+      "format": "interactive",
+      "sessions": 16,
+      "blurb": "A world model learned from one habitual route imagined 100 percent of routes would arrive; the real yard delivered 41.7. Latent dynamics, joint-embedding prediction and planning in imagination, taught as a data problem on a constructed freight yard, with a learn-then-plan bench that runs in the page."
     },
     {
       "slug": "learn-how-llms-work-with-phoebe",
