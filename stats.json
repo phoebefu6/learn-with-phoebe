@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-19",
-  "courses_live": 249,
-  "courses_planned": 18,
+  "courses_live": 250,
+  "courses_planned": 17,
   "courses_total": 267,
-  "sessions_live": 2539,
+  "sessions_live": 2545,
   "buckets_live": 18,
   "repos_live": 267,
   "live_course_slugs": [
@@ -121,6 +121,7 @@
     "learn-excel-sheets-with-phoebe",
     "learn-executive-briefings-with-phoebe",
     "learn-experimentation-with-phoebe",
+    "learn-explainable-ai-with-phoebe",
     "learn-facilitation-with-phoebe",
     "learn-feature-engineering-with-phoebe",
     "learn-finance-with-phoebe",
@@ -372,6 +373,7 @@
     "learn-excel-sheets-with-phoebe": "2026-10-31",
     "learn-executive-briefings-with-phoebe": "2026-11-08",
     "learn-experimentation-with-phoebe": "2026-08-20",
+    "learn-explainable-ai-with-phoebe": "2026-12-19",
     "learn-facilitation-with-phoebe": "2026-10-06",
     "learn-feature-engineering-with-phoebe": "2026-08-20",
     "learn-finance-with-phoebe": "2026-09-20",
