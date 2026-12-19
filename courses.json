@@ -2998,9 +2998,8 @@
       "bucket": "ds",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
+      "format": "interactive",
+      "sessions": 6,
       "blurb": "Why a loan model said what it said: shuffle importance, exact Shapley values from all 64 combinations, partial dependence, counterfactuals and explaining LLMs, plus where each explanation misleads. Live on a constructed lender."
     },
     {
