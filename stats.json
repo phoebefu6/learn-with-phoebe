@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-20",
-  "courses_live": 251,
+  "courses_live": 252,
   "courses_planned": 16,
-  "courses_total": 267,
-  "sessions_live": 2561,
+  "courses_total": 268,
+  "sessions_live": 2575,
   "buckets_live": 18,
   "repos_live": 268,
   "live_course_slugs": [
@@ -208,6 +208,7 @@
     "learn-rfm-modeling-with-phoebe",
     "learn-runbooks-postmortems-with-phoebe",
     "learn-sales-pipeline-analytics-with-phoebe",
+    "learn-self-hosting-with-phoebe",
     "learn-ship-data-app-aws-with-phoebe",
     "learn-ship-ecommerce-enabler-with-phoebe",
     "learn-ship-first-data-product-with-phoebe",
@@ -461,6 +462,7 @@
     "learn-rfm-modeling-with-phoebe": "2026-09-24",
     "learn-runbooks-postmortems-with-phoebe": "2026-11-11",
     "learn-sales-pipeline-analytics-with-phoebe": "2026-10-11",
+    "learn-self-hosting-with-phoebe": "2026-12-20",
     "learn-ship-data-app-aws-with-phoebe": "2026-12-01",
     "learn-ship-ecommerce-enabler-with-phoebe": "2026-09-30",
     "learn-ship-first-data-product-with-phoebe": "2026-12-17",
@@ -512,7 +514,5 @@
     "learn-yoga-theory-with-phoebe": "2026-08-20",
     "learn-yoga-with-phoebe": "2026-12-15"
   },
-  "unlisted_course_repos": [
-    "learn-self-hosting-with-phoebe"
-  ]
+  "unlisted_course_repos": []
 }
