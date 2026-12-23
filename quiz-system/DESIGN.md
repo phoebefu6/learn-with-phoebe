@@ -210,7 +210,7 @@ Attendee name, email and score is personal data, and some attendees will be clie
 - Purpose line printed at the top of every form: what is collected, why, who sees it, how long kept.
 - Retention: scores kept 12 months, then aggregated and the identifiers dropped.
 - Access: the Sheet stays inside the Workspace, link sharing off, Phoebe plus named admins only.
-- If the audience is client staff, the client's own DPA governs. Route B2B through example-company.
+- If the audience is client staff, the client's own DPA governs. Agree the contract route before any B2B session.
 - Do not put email addresses in any public artefact: the hub quiz page links to forms, never to results.
 
 ---
