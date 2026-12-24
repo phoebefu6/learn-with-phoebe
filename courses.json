@@ -2894,6 +2894,17 @@
       "blurb": "BigQuery in depth - what you pay for, partitioning and clustering, nested data, views, access controls and BigQuery ML - with a bench that prices Kettle & Co's constructed Tea Club queries rung by rung."
     },
     {
+      "slug": "learn-google-cloud-engineer-with-phoebe",
+      "title": "Google Cloud Engineer: Hands-On",
+      "icon": "🚢",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Run one small service in your own Google Cloud account: set spending limits, release and roll back, give it an identity, connect private data, try Kubernetes, then find three planted faults and shut it all down. For constructed Pellworth Parts."
+    },
+    {
       "slug": "learn-world-models-with-phoebe",
       "title": "World Models",
       "icon": "🌍",
