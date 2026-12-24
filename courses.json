@@ -2509,6 +2509,17 @@
       "blurb": "The profit line behind a discount, the pocket price waterfall and willingness to pay, for Kettle & Co; ends in a lab that tests Black Friday 2017 promo lift on real Olist rows."
     },
     {
+      "slug": "learn-aws-launchpad-with-phoebe",
+      "title": "AWS & AI Launchpad",
+      "icon": "🛫",
+      "bucket": "deng",
+      "diff": 1,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 8,
+      "blurb": "AWS and AI basics for three exams - Cloud Practitioner, AI Practitioner and AI Business Strategist - with a timed Python drill in every session, from cleaning a server list to a one-page report from a raw log, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-aws-with-phoebe",
       "title": "AWS for Data & AI Teams",
       "icon": "☁️",
