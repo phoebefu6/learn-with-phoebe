@@ -2520,6 +2520,17 @@
       "blurb": "AWS and AI basics for three exams - Cloud Practitioner, AI Practitioner and AI Business Strategist - with a timed Python drill in every session, from cleaning a server list to a one-page report from a raw log, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-architect-with-phoebe",
+      "title": "Architect for Failure on AWS",
+      "icon": "🛟",
+      "bucket": "deng",
+      "diff": 2,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Design AWS systems that keep working when servers, zones and people fail, for the Solutions Architect - Associate exam - switch off a zone, undo a bad delete and defend one design, with a timed Python drill in every session, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-aws-with-phoebe",
       "title": "AWS for Data & AI Teams",
       "icon": "☁️",
