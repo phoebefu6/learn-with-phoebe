@@ -2872,6 +2872,17 @@
       "blurb": "From one question to three real users in eight sessions: cut it to two weeks, get trusted data, make it run alone, test your checks on thirty real mornings, launch small and review honestly."
     },
     {
+      "slug": "learn-fde-playbook-with-phoebe",
+      "title": "The FDE Playbook",
+      "icon": "🧭",
+      "bucket": "ship",
+      "diff": 3,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Run one 30-day project at a customer as a forward deployed engineer - find the real problem, cut it to size, work inside their AWS account, survive a bad Tuesday, hand it over - with a 25-minute Python drill in every session, one AWS lab and a mock interview day, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-data-collection-with-phoebe",
       "title": "Data Collection: APIs & Scraping",
       "icon": "🧲",
