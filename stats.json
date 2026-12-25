@@ -1,12 +1,13 @@
 {
   "updated": "2026-12-25",
-  "courses_live": 257,
+  "courses_live": 258,
   "courses_planned": 16,
-  "courses_total": 273,
-  "sessions_live": 2607,
+  "courses_total": 274,
+  "sessions_live": 2613,
   "buckets_live": 18,
-  "repos_live": 273,
+  "repos_live": 274,
   "live_course_slugs": [
+    "learn-adk-agents-with-phoebe",
     "learn-afro-dance-with-phoebe",
     "learn-agent-launch-with-phoebe",
     "learn-agent-ready-platform-with-phoebe",
@@ -266,6 +267,7 @@
     "learn-yoga-with-phoebe"
   ],
   "first_seen": {
+    "learn-adk-agents-with-phoebe": "2026-12-25",
     "learn-afro-dance-with-phoebe": "2026-12-17",
     "learn-agent-launch-with-phoebe": "2026-08-20",
     "learn-agent-ready-platform-with-phoebe": "2026-12-18",
