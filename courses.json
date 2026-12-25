@@ -3172,6 +3172,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Build a repair desk with Google's Agent Development Kit in your own Google Cloud account: read its record, control its memory, draw the order of work, test one agent against a team, call a supplier's agent, then break it on purpose. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-google-data-cloud-with-phoebe",
+      "title": "Data Cloud for Agents",
+      "icon": "🧊",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Take an old nightly Spark job off its machine in your own Google Cloud account and prove that the answers match: one Iceberg table for Spark and BigQuery, 20 buyers after 5 parts in AlloyDB and Spanner, customers hidden, and an agent that reads a catalog. For constructed Pellworth Parts."
     }
   ]
 }
