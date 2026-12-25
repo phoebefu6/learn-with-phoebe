@@ -3128,6 +3128,17 @@
       "sessions": 0,
       "status": "planned",
       "blurb": "Speaking when someone else holds the questions - interviews, podcasts and panels, with prep sheets and answer frames; Public Speaking keeps the solo talk."
+    },
+    {
+      "slug": "learn-gemini-for-builders-with-phoebe",
+      "title": "Gemini for Builders",
+      "icon": "💎",
+      "bucket": "ai",
+      "diff": 2,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Build with Gemini in your own Google Cloud account: read the receipt for every call, get answers a program can use, let it look things up inside your rules, check what it reads, pay less for repeats, and choose a model with evidence. For constructed Pellworth Parts."
     }
   ]
 }
