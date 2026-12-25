@@ -3194,6 +3194,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Take an old nightly Spark job off its machine in your own Google Cloud account and prove that the answers match: one Iceberg table for Spark and BigQuery, 20 buyers after 5 parts in AlloyDB and Spanner, customers hidden, and an agent that reads a catalog. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-google-grounding-with-phoebe",
+      "title": "Ground It: Documents, Old Systems and MCP",
+      "icon": "📌",
+      "bucket": "ai",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Build an agent in your own Google Cloud account that proves what it says: find the right page among 60 documents, check every quote, put an old order system behind a locked MCP server on Cloud Run, then test it with 20 questions and report the result. For constructed Pellworth Parts."
     }
   ]
 }
