@@ -2542,6 +2542,17 @@
       "blurb": "Build an online booking app from Lambda, DynamoDB and queues for the Developer - Associate exam - never double-book, send each text once, undo a half-finished booking - with a timed Python drill in every session, a 60-minute live build and one AWS lab, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-genai-with-phoebe",
+      "title": "Production GenAI on Bedrock",
+      "icon": "🛎️",
+      "bucket": "deng",
+      "diff": 4,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Build an assistant that answers patients from a clinic's own leaflets and can move an appointment, for the Generative AI Developer - Professional exam - pick a model, write the agent loop, set safety limits, stop a bad release - with a timed Python drill in every session, a 60-minute live build and one AWS lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-aws-with-phoebe",
       "title": "AWS for Data & AI Teams",
       "icon": "☁️",
