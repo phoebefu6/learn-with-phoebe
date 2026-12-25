@@ -2531,6 +2531,17 @@
       "blurb": "Design AWS systems that keep working when servers, zones and people fail, for the Solutions Architect - Associate exam - switch off a zone, undo a bad delete and defend one design, with a timed Python drill in every session, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-serverless-with-phoebe",
+      "title": "Serverless and Event-Driven Apps on AWS",
+      "icon": "📨",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Build an online booking app from Lambda, DynamoDB and queues for the Developer - Associate exam - never double-book, send each text once, undo a half-finished booking - with a timed Python drill in every session, a 60-minute live build and one AWS lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-aws-with-phoebe",
       "title": "AWS for Data & AI Teams",
       "icon": "☁️",
