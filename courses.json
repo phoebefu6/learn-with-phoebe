@@ -3150,6 +3150,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Build with Gemini in your own Google Cloud account: read the receipt for every call, get answers a program can use, let it look things up inside your rules, check what it reads, pay less for repeats, and choose a model with evidence. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-adk-agents-with-phoebe",
+      "title": "Agents in Code with ADK",
+      "icon": "🤝",
+      "bucket": "ai",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Build a repair desk with Google's Agent Development Kit in your own Google Cloud account: read its record, control its memory, draw the order of work, test one agent against a team, call a supplier's agent, then break it on purpose. For constructed Pellworth Parts."
     }
   ]
 }
