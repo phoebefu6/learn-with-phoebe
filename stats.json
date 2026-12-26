@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "courses_live": 263,
   "courses_planned": 16,
   "courses_total": 279,
   "sessions_live": 2643,
   "buckets_live": 18,
-  "repos_live": 281,
+  "repos_live": 282,
   "live_course_slugs": [
     "learn-adk-agents-with-phoebe",
     "learn-afro-dance-with-phoebe",
