@@ -2762,6 +2762,17 @@
       "blurb": "Move ten years of data while people work, split the group that slows a Spark job, place rows in Redshift, trust a live screen, stop a bad file and decide who may see what - with a Python drill in every session, a 60-minute live build and one AWS Glue lab, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-release-with-phoebe",
+      "title": "AWS Run and Release",
+      "icon": "🛟",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Wake people only for what matters, build once, let few patients see a bad version, catch changes made by hand and let a repair run by itself - with a Python drill in every session, a 60-minute live incident and one AWS release lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-agent-ready-platform-with-phoebe",
       "title": "Agent-Ready Data Platform",
       "icon": "🤖",
