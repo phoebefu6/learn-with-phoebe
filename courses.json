@@ -2784,6 +2784,17 @@
       "blurb": "Train only on what was known that day, rent spare machines without paying twice, let a new model go live with care, choose where it answers, and learn from results that your own calls changed - with a Python drill in every session, a 60-minute live build and one AWS lab, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-security-with-phoebe",
+      "title": "AWS Security in Depth",
+      "icon": "🗝️",
+      "bucket": "deng",
+      "diff": 4,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Follow one stolen key through six sessions - what it reaches, how you notice, who can really open a file, limits for many accounts, and what to do in the first hour - with a Python drill in every session, a 60-minute live incident and one AWS lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-agent-ready-platform-with-phoebe",
       "title": "Agent-Ready Data Platform",
       "icon": "🤖",
