@@ -3227,6 +3227,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Build an agent in your own Google Cloud account that proves what it says: find the right page among 60 documents, check every quote, put an old order system behind a locked MCP server on Cloud Run, then test it with 20 questions and report the result. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-google-agent-ops-with-phoebe",
+      "title": "Ship It or Block It: Test, Run and Watch Agents",
+      "icon": "🚧",
+      "bucket": "ai",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Build the safety net around an agent in your own Google Cloud account: 20 test questions, a judge you have checked, a gate that blocks worse versions, a home chosen by cost and waiting time, a record of every step, and a watch that emails you when live answers get worse. For constructed Pellworth Parts."
     }
   ]
 }
