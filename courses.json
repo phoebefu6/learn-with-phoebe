@@ -2773,6 +2773,17 @@
       "blurb": "Wake people only for what matters, build once, let few patients see a bad version, catch changes made by hand and let a repair run by itself - with a Python drill in every session, a 60-minute live incident and one AWS release lab, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-ml-engineer-with-phoebe",
+      "title": "ML Engineering on SageMaker",
+      "icon": "📈",
+      "bucket": "deng",
+      "diff": 3,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Train only on what was known that day, rent spare machines without paying twice, let a new model go live with care, choose where it answers, and learn from results that your own calls changed - with a Python drill in every session, a 60-minute live build and one AWS lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-agent-ready-platform-with-phoebe",
       "title": "Agent-Ready Data Platform",
       "icon": "🤖",
