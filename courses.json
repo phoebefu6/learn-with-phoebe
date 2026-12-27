@@ -2795,6 +2795,17 @@
       "blurb": "Follow one stolen key through six sessions - what it reaches, how you notice, who can really open a file, limits for many accounts, and what to do in the first hour - with a Python drill in every session, a 60-minute live incident and one AWS lab, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-aws-enterprise-architect-with-phoebe",
+      "title": "AWS Enterprise Architect",
+      "icon": "🏥",
+      "bucket": "deng",
+      "diff": 4,
+      "audience": "builder",
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Two companies become one - join networks that use the same addresses, share one app between thirteen clinics, empty a server room before the contract ends, replace an old system in use, survive a lost region, and defend the design - with a Python drill in every session, a 60-minute live review and one AWS lab, for constructed Brackenhall Clinics."
+    },
+    {
       "slug": "learn-agent-ready-platform-with-phoebe",
       "title": "Agent-Ready Data Platform",
       "icon": "🤖",
