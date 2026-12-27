@@ -3282,6 +3282,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Attack your own agent 12 ways in your own Google Cloud account, then add five locks one at a time: a customer sign-in, the agent's own badge, a text screen, a list of allowed places, and a refund limit with a person who says yes. After every lock you attack again and count what still gets through. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-google-coding-agents-with-phoebe",
+      "title": "Check Its Work: Ship with Antigravity and Agents CLI",
+      "icon": "🔍",
+      "bucket": "ai",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Let a coding agent change an old system that nobody fully understands, and build what decides if the change may stay: a fence, house rules, a replay of 1,000 old orders, a hook, and a second reviewer. Then it builds a new agent, and only the code that passed your exam goes live on Google Cloud. For constructed Pellworth Parts."
     }
   ]
 }
