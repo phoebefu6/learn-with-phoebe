@@ -2938,6 +2938,17 @@
       "blurb": "Run one 30-day project at a customer as a forward deployed engineer - find the real problem, cut it to size, work inside their AWS account, survive a bad Tuesday, hand it over - with a 25-minute Python drill in every session, one AWS lab and a mock interview day, for constructed Brackenhall Clinics."
     },
     {
+      "slug": "learn-google-land-it-with-phoebe",
+      "title": "Land It at a Customer",
+      "icon": "🛬",
+      "bucket": "ship",
+      "diff": 3,
+      "audience": "builder",
+      "format": "project",
+      "sessions": 6,
+      "blurb": "Your order desk works in your own Google Cloud project, and the customer says: now put it in ours. Write it as Terraform code, land it with a borrowed badge under their rules, find what somebody changed by hand, leave it with their engineer and a runbook, and show it in five minutes while something breaks. For constructed Pellworth Parts."
+    },
+    {
       "slug": "learn-data-collection-with-phoebe",
       "title": "Data Collection: APIs & Scraping",
       "icon": "🧲",
