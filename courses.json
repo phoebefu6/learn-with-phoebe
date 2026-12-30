@@ -3055,10 +3055,9 @@
       "bucket": "ds",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Bandits, Markov decision processes and Q-learning on a gridworld bench that learns in the page, with where RL pays off in business and where it does not."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "When a system should learn by trying, and what the trying costs: bandits, Q-learning on a warehouse robot that learns in the page, rewards that teach the wrong thing, and where it pays off in a business."
     },
     {
       "slug": "learn-diffusion-models-with-phoebe",
