@@ -3102,10 +3102,9 @@
       "bucket": "deng",
       "diff": 2,
       "audience": "builder",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Agreements between data producers and consumers - schemas, quality rules, ownership and safe schema change - enforced in CI; Analytics Engineering keeps dbt modelling."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Who promised this column would not change? Write a contract for a real table, see which of 12 reports break under ten ordinary changes, block the merge, and get a producer to sign. Analytics Engineering keeps dbt modelling."
     },
     {
       "slug": "learn-semantic-layer-with-phoebe",
