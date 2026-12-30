@@ -3112,10 +3112,9 @@
       "bucket": "deng",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "One definition per metric - dbt Semantic Layer, Cube and LookML compared - and how a semantic layer grounds text-to-SQL and BI on the same numbers."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Three tools, three October revenues, no error message. Define a metric once, build a small layer that writes the SQL, try three traps on sixty questions, give AI the same definitions, and move reports over one at a time."
     },
     {
       "slug": "learn-duckdb-polars-with-phoebe",
