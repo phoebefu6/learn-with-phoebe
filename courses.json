@@ -3032,10 +3032,9 @@
       "bucket": "ai",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Tokens, embeddings and attention built up from scratch, with an in-browser attention view; the layer between Deep Learning and LLM Inference."
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "Tokens, embeddings and attention built up from scratch, then a real 234,752-number transformer running in the page - change a word, silence a head, see what it costs; the layer between Deep Learning and LLM Inference."
     },
     {
       "slug": "learn-post-training-reasoning-with-phoebe",
