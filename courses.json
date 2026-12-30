@@ -3210,10 +3210,9 @@
       "bucket": "comm",
       "diff": 2,
       "audience": "everyone",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Hard feedback, saying no and repairing trust with structured scripts and practice drills; Performance Management keeps the review cycle and Negotiation keeps the deal."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "How to say the hard thing and still work together on Monday: facts over judgements, staying steady when they get upset, saying no to someone senior, repairing trust. A practice room lets you walk all 228 paths through four constructed talks."
     },
     {
       "slug": "learn-media-podcast-panels-with-phoebe",
