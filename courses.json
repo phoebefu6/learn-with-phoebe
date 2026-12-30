@@ -3043,10 +3043,9 @@
       "bucket": "ai",
       "diff": 4,
       "audience": "builder",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "What happens after pretraining - SFT, RLHF, DPO, reward from checkable answers and test-time compute - and why reasoning models behave as they do; Fine-tuning SLM keeps LoRA."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "How a next-word predictor becomes an assistant that reasons: tune one small model in the page by examples, votes and rewards, see a reward climb while quality falls, and learn what to trust. Fine-Tuning keeps the hands-on training."
     },
     {
       "slug": "learn-reinforcement-learning-with-phoebe",
