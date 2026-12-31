@@ -3077,10 +3077,9 @@
       "bucket": "deng",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Reference architectures, warehouse vs lakehouse vs mesh, and architecture decision records for a constructed retailer; System Design keeps general software architecture."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Which data platform design would you defend, and why? Price four designs on your own five numbers, see that none wins everywhere, write the decision record, and run the review before the board does."
     },
     {
       "slug": "learn-data-mesh-operating-model-with-phoebe",
