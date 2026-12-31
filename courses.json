@@ -3186,10 +3186,9 @@
       "bucket": "lead",
       "diff": 2,
       "audience": "leader",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Training your own team - skills matrix, learning paths, practice and measuring the uplift; Data Literacy is the learner side and Course Design keeps session craft."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Plan training that changes the work: start from the job, map the skills, schedule 850 people with two trainers, and test whether the course did anything at all."
     },
     {
       "slug": "learn-difficult-conversations-with-phoebe",
