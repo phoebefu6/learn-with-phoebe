@@ -3208,10 +3208,9 @@
       "bucket": "comm",
       "diff": 2,
       "audience": "everyone",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Speaking when someone else holds the questions - interviews, podcasts and panels, with prep sheets and answer frames; Public Speaking keeps the solo talk."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Someone else asks the questions. Make your point, answer honestly, and see which seconds of your reply survive the cut, in interviews, podcasts and panels."
     },
     {
       "slug": "learn-gemini-for-builders-with-phoebe",
