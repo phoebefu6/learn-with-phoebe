@@ -3288,6 +3288,17 @@
       "format": "project",
       "sessions": 6,
       "blurb": "Let a coding agent change an old system that nobody fully understands, and build what decides if the change may stay: a fence, house rules, a replay of 1,000 old orders, a hook, and a second reviewer. Then it builds a new agent, and only the code that passed your exam goes live on Google Cloud. For constructed Pellworth Parts."
+    },
+    {
+      "slug": "learn-model-fairness-with-phoebe",
+      "title": "Fairness in Models",
+      "icon": "⚖️",
+      "bucket": "ds",
+      "diff": 3,
+      "audience": "both",
+      "format": "interactive",
+      "sessions": 14,
+      "blurb": "Four measures of fair, one loan model, and a board that wants all of them. Move two cutoffs on a live bench, see why unequal repayment makes that impossible, price each choice in money and people, then defend one on a single page. For constructed Fennimore Loans."
     }
   ]
 }
