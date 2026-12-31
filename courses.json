@@ -3123,10 +3123,9 @@
       "bucket": "prog",
       "diff": 2,
       "audience": "builder",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "The modern single-machine Python data stack - DuckDB SQL over files and Polars lazy frames - benchmarked against pandas on the same rows; Python Data Analysis keeps pandas."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "How far can one laptop go before you need a warehouse? SQL straight on files, lazy frames, the same job in pandas, Polars and DuckDB over 20 million real trips, and what to do when memory runs out."
     },
     {
       "slug": "learn-explainable-ai-with-phoebe",
