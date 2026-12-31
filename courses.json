@@ -3087,10 +3087,9 @@
       "bucket": "lead",
       "diff": 3,
       "audience": "leader",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Domains, a self-serve platform and federated governance as an operating-model choice - when mesh fits, when it fails, and how to fund and staff it; Data Strategy keeps the why."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Should each business area own its own data? Compare a central team with domain teams on days, cost and broken rules, decide who pays, and learn when to say no to a data mesh."
     },
     {
       "slug": "learn-data-contracts-with-phoebe",
