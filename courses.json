@@ -3153,10 +3153,9 @@
       "bucket": "biz",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Search in the AI answer era - classic SEO plus generative engine optimisation, getting cited in AI answers, and how to measure both; Marketing Analytics keeps the channel view."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "How do people find you when an AI answers first? Edit one page against forty rivals, see why keyword stuffing stops working, count AI answers honestly, and leave with a 90-day plan."
     },
     {
       "slug": "learn-cdp-crm-lifecycle-with-phoebe",
