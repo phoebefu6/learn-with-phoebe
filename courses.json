@@ -3065,10 +3065,9 @@
       "bucket": "ai",
       "diff": 3,
       "audience": "builder",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "How image and video generators work inside - noise, denoising, guidance and latents - on a toy diffusion bench; AI Illustration and AI Design keep the using side and image rights."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "How does an image model turn noise into a picture? Run a real small diffusion model in your browser, turn the guidance dial until it breaks, and leave with a dial sheet for any image tool."
     },
     {
       "slug": "learn-data-architecture-with-phoebe",
