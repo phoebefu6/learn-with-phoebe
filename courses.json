@@ -3175,10 +3175,9 @@
       "bucket": "biz",
       "diff": 2,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Positioning, brand architecture and brand equity for a company, measured with brand tracking and brand lift; Personal Branding and AI Branding keep their sides."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "What is a brand worth, and is it getting stronger? Value one three ways, track it for 12 waves, catch the jump that came from a new question, and write a budget request finance can trust."
     },
     {
       "slug": "learn-data-ai-academy-with-phoebe",
