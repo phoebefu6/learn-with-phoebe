@@ -3143,10 +3143,9 @@
       "bucket": "ds",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Who to target, not just who will churn - uplift models, the four customer types and next-best-action ranking; Customer Retention keeps churn and Causal Inference keeps the theory."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Who should you contact, and who should you leave alone? Rank 32,000 real customers by uplift or by likelihood, see what a fair test can and cannot prove, and turn the score into a next best action."
     },
     {
       "slug": "learn-seo-geo-with-phoebe",
