@@ -3164,10 +3164,9 @@
       "bucket": "data",
       "diff": 3,
       "audience": "both",
-      "format": "concept",
-      "sessions": 0,
-      "status": "planned",
-      "blurb": "Identity, audiences, reverse ETL and lifecycle journeys from one customer profile, continuing Kettle & Co; Entity Resolution keeps matching and Customer Retention keeps churn."
+      "format": "interactive",
+      "sessions": 6,
+      "blurb": "Who should hear from you, what about, and did it work? Join five systems into one customer, sync the list back out, run 90 days of messages, and see why one quarter often proves nothing."
     },
     {
       "slug": "learn-brand-strategy-with-phoebe",
